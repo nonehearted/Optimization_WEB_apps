@@ -29,3 +29,4 @@
 
 [Учебная практика тема 6](https://github.com/nonehearted/Optimization_WEB_apps/blob/main/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0_6_Email-%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82%D0%B8%D0%BD%D0%B3_fixed2%20(1)%20(1).pdf)
 
+[Итоговый отчет](https://github.com/nonehearted/Optimization_WEB_apps/blob/main/%D0%98%D1%82%D0%BE%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9_%D0%BE%D1%82%D1%87%D0%B5%D1%82_%D0%A3%D0%9F_09_02_%D0%A1%D0%B5%D0%BC%D0%B5%D1%80%D0%BE%D0%B2.pdf)

@@ -30,3 +30,6 @@
 [Учебная практика тема 6](https://github.com/nonehearted/Optimization_WEB_apps/blob/main/%D0%98%D1%82%D0%BE%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9_%D0%BE%D1%82%D1%87%D0%B5%D1%82_%D0%A3%D0%9F_09_02_%D0%A1%D0%B5%D0%BC%D0%B5%D1%80%D0%BE%D0%B2_final.pdf)
 
 [Итоговый отчет](https://github.com/nonehearted/Optimization_WEB_apps/blob/main/%D0%98%D1%82%D0%BE%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9_%D0%BE%D1%82%D1%87%D0%B5%D1%82_%D0%A3%D0%9F_09_02_%D0%A1%D0%B5%D0%BC%D0%B5%D1%80%D0%BE%D0%B2_%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_signed.pdf)
+
+# Сдать в пятницу
+[Дз ГОСТ 19 и 34](https://github.com/nonehearted/Optimization_WEB_apps/blob/main/%D0%93%D0%9E%D0%A1%D0%A2%2019%20%D0%B8%20%D0%93%D0%9E%D0%A1%D0%A2%2034.md)

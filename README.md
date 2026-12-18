@@ -44,3 +44,5 @@
 [лр2](https://github.com/nonehearted/Optimization_WEB_apps/blob/main/LR2_Semerov_SUSU_fixed2.pdf)
 
 [лр4](https://github.com/nonehearted/Optimization_WEB_apps/blob/main/LR4_Semerov_Windows.pdf)
+
+[лр5](https://github.com/nonehearted/Optimization_WEB_apps/blob/main/LR5_Semerov_Windows.pdf)

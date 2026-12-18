@@ -37,3 +37,5 @@
 [Анализ по запросам](https://github.com/nonehearted/Optimization_WEB_apps/blob/main/SEO_HLTV_Semerov.pdf)
 
 [Анализ robots.txt солнцево](https://github.com/nonehearted/Optimization_WEB_apps/blob/main/Robots_Solntsevo_Semerov_final.pdf)
+
+[ЛР3](https://github.com/nonehearted/Optimization_WEB_apps/blob/main/%D0%9B%D0%A03_%D0%A1%D0%B5%D0%BC%D0%B5%D1%80%D0%BE%D0%B2_Semerov_Realty_fixed2_%D1%84%D0%B8%D0%BD%D0%B0%D0%BB.pdf))

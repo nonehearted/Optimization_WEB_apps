@@ -48,3 +48,5 @@
 [лр5](https://github.com/nonehearted/Optimization_WEB_apps/blob/main/LR5_Semerov_Windows.pdf)
 
 [лр6](https://github.com/nonehearted/Optimization_WEB_apps/blob/main/LR6_Semerov.pdf)
+
+[лр7](https://github.com/nonehearted/Optimization_WEB_apps/blob/main/LR7_Semerov.pdf)
